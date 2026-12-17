@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ANNAM — Eat Natural, Live Natural</title>
+<meta name="description" content="Export-quality whole spices, seeds and mukhwas from Gujarat. Precisely processed with German technology." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Manrope:wght@400;500;600;700&family=Marcellus&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Announcement -->
+<div class="announce">
+  <div class="announce__track">
+    <span>Free delivery on orders above ₹499</span><i></i>
+    <span>Export-quality since 1981</span><i></i>
+    <span>Bühler Sortex-cleaned in Gujarat</span><i></i>
+    <span>No artificial colours or preservatives</span><i></i>
+    <span>Free delivery on orders above ₹499</span><i></i>
+    <span>Export-quality since 1981</span><i></i>
+    <span>Bühler Sortex-cleaned in Gujarat</span><i></i>
+    <span>No artificial colours or preservatives</span><i></i>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="header" id="header">
+  <a href="#" class="brand" aria-label="Annam home">
+    <svg class="brand__mark" viewBox="0 0 100 92" aria-hidden="true">
+      <path d="M50 2 L98 88 H2 Z M50 27 L80 77 H57 L50 85 L43 77 H20 Z" fill="var(--olive)" fill-rule="evenodd"/>
+      <circle cx="50" cy="61" r="11" fill="none" stroke="var(--gold)" stroke-width="6"/>
+    </svg>
+    <span class="brand__word">ANNAM</span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="#shop">Shop</a>
+    <a href="#categories">Whole Spices</a>
+    <a href="#categories">Mukhwas</a>
+    <a href="#process">Our Process</a>
+    <a href="#story">Our Story</a>
+  </nav>
+  <div class="header__actions">
+    <button class="icon-btn" aria-label="Search">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    </button>
+    <button class="icon-btn" aria-label="Account">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+    </button>
+    <button class="icon-btn cart-btn" aria-label="Cart">
+      <svg viewBox="0 0 24 24"><path d="M5 7h14l-1.3 11.2a2 2 0 0 1-2 1.8H8.3a2 2 0 0 1-2-1.8z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<main>
+<!-- HERO: sticky 3D scene -->
+<section class="hero" id="hero">
+  <div class="hero__sticky">
+    <div class="hero__glow"></div>
+    <div class="hero__stage"><canvas id="scene" aria-hidden="true"></canvas></div>
+
+    <div class="hero__content">
+      <p class="eyebrow"><span class="dot"></span> From the spice heartland of Gujarat</p>
+      <h1 class="hero__title">
+        <span class="line"><span>Eat Natural.</span></span>
+        <span class="line line--accent"><span>Live Natural.</span></span>
+      </h1>
+      <p class="hero__sub">Export-grade whole spices, seeds &amp; mukhwas — sourced from Saurashtra, precisely processed with German technology, and packed for your kitchen.</p>
+      <div class="hero__cta">
+        <a href="#shop" class="btn btn--primary">Shop bestsellers
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#story" class="btn btn--ghost">Our story</a>
+      </div>
+    </div>
+
+    <ol class="hero__steps" aria-label="From farm to bowl">
+      <li data-step="0"><b>01</b><span>Sourced fresh <br/>from Saurashtra</span></li>
+      <li data-step="1"><b>02</b><span>Sortex-cleaned <br/>on Bühler machines</span></li>
+      <li data-step="3"><b>03</b><span>Into your bowl, <br/>pure &amp; natural</span></li>
+    </ol>
+
+    <div class="hero__scroll"><span>Scroll</span><i></i></div>
+  </div>
+</section>
+
+<!-- Marquee -->
+<section class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Fennel · Variyali</span><em>✦</em><span>Black Sesame · Kala Til</span><em>✦</em><span>Dill · Suva</span><em>✦</em><span>Til Ajmo Mix</span><em>✦</em><span>Gotli Mukhwas</span><em>✦</em>
+    <span>Fennel · Variyali</span><em>✦</em><span>Black Sesame · Kala Til</span><em>✦</em><span>Dill · Suva</span><em>✦</em><span>Til Ajmo Mix</span><em>✦</em><span>Gotli Mukhwas</span><em>✦</em>
+  </div>
+</section>
+
+<!-- Categories -->
+<section class="section categories" id="categories">
+  <div class="section__head reveal">
+    <p class="kicker">Shop by category</p>
+    <h2>Everything your kitchen<br/>reaches for, done right.</h2>
+  </div>
+  <div class="cat-grid">
+    <a href="#shop" class="cat cat--spice reveal">
+      <div class="cat__img"><img src="assets/fennel.webp" alt="Annam fennel seeds pouch" loading="lazy"/></div>
+      <div class="cat__body">
+        <h3>Whole Spices &amp; Seeds</h3>
+        <p>Fennel, dill, black sesame — bold, clean and uniform.</p>
+        <span class="cat__link">Explore <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+    </a>
+    <a href="#shop" class="cat cat--mukhwas reveal">
+      <div class="cat__img"><img src="assets/gotli-mix.webp" alt="Annam gotli mix mukhwas pouch" loading="lazy"/></div>
+      <div class="cat__body">
+        <h3>Mukhwas &amp; Mouth Fresheners</h3>
+        <p>Roasted after-meal blends that help digestion, naturally.</p>
+        <span class="cat__link">Explore <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+    </a>
+    <a href="#bulk" class="cat cat--bulk reveal">
+      <div class="cat__img"><img src="assets/black-sesame.webp" alt="Annam black sesame pouch" loading="lazy"/></div>
+      <div class="cat__body">
+        <h3>Value &amp; Bulk Packs</h3>
+        <p>From 50 g to 30 kg — for homes, caterers and restaurants.</p>
+        <span class="cat__link">Explore <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- Bestsellers -->
+<section class="section shop" id="shop">
+  <div class="section__head section__head--row reveal">
+    <div>
+      <p class="kicker">Bestsellers</p>
+      <h2>Premium quality, in every pouch.</h2>
+    </div>
+    <div class="tabs" role="tablist">
+      <button class="tab is-active" data-filter="all">All</button>
+      <button class="tab" data-filter="spice">Spices &amp; Seeds</button>
+      <button class="tab" data-filter="mukhwas">Mukhwas</button>
+    </div>
+  </div>
+
+  <div class="product-grid" id="productGrid">
+    <article class="product reveal" data-cat="spice">
+      <span class="badge badge--red">42% off</span>
+      <div class="product__img"><img src="assets/fennel.webp" alt="Annam Premium Fennel Seeds 900g" loading="lazy"/></div>
+      <div class="product__info">
+        <p class="product__tag">Saunf · Variyali</p>
+        <h3>Premium Fennel Seeds</h3>
+        <p class="product__meta">900 g · Bold green, Sortex-cleaned</p>
+        <div class="product__buy">
+          <div class="price"><b>₹520</b><s>₹899</s></div>
+          <button class="add" aria-label="Add Premium Fennel Seeds to cart"><span>Add</span><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product reveal" data-cat="spice">
+      <span class="badge badge--gold">Bestseller</span>
+      <div class="product__img"><img src="assets/black-sesame.webp" alt="Annam Black Sesame Seeds 900g" loading="lazy"/></div>
+      <div class="product__info">
+        <p class="product__tag">Kala Til</p>
+        <h3>Black Sesame Seeds</h3>
+        <p class="product__meta">900 g · Natural, unhulled</p>
+        <div class="product__buy">
+          <div class="price"><b>₹404</b><s>₹699</s></div>
+          <button class="add" aria-label="Add Black Sesame Seeds to cart"><span>Add</span><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product reveal" data-cat="mukhwas">
+      <span class="badge badge--red">17% off</span>
+      <div class="product__img"><img src="assets/gotli-mix.webp" alt="Annam Salty Gotli Mix Mukhwas 900g" loading="lazy"/></div>
+      <div class="product__info">
+        <p class="product__tag">Mouth freshener</p>
+        <h3>Salty Gotli Mix Mukhwas</h3>
+        <p class="product__meta">900 g · Sesame, dill, carom, fennel &amp; gotli</p>
+        <div class="product__buy">
+          <div class="price"><b>₹413</b><s>₹500</s></div>
+          <button class="add" aria-label="Add Salty Gotli Mix Mukhwas to cart"><span>Add</span><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product reveal" data-cat="mukhwas">
+      <span class="badge badge--teal">New</span>
+      <div class="product__img"><img src="assets/til-ajmo.webp" alt="Annam Salty Til Ajmo Mix 900g" loading="lazy"/></div>
+      <div class="product__info">
+        <p class="product__tag">Digestive mukhwas</p>
+        <h3>Salty Til Ajmo Mix</h3>
+        <p class="product__meta">900 g · Carom &amp; sesame</p>
+        <div class="product__buy">
+          <div class="price"><b>₹371</b><s>₹390</s></div>
+          <button class="add" aria-label="Add Salty Til Ajmo Mix to cart"><span>Add</span><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product reveal" data-cat="spice">
+      <div class="product__img"><img src="assets/dill.webp" alt="Annam Premium Dill Seeds 900g" loading="lazy"/></div>
+      <div class="product__info">
+        <p class="product__tag">Suva · Sathakuppai</p>
+        <h3>Premium Dill Seeds</h3>
+        <p class="product__meta">900 g · Export-quality</p>
+        <div class="product__buy">
+          <div class="price"><b>₹349</b></div>
+          <button class="add" aria-label="Add Premium Dill Seeds to cart"><span>Add</span><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+        </div>
+      </div>
+    </article>
+
+    <a href="#categories" class="product product--more reveal" data-cat="all">
+      <div>
+        <p class="kicker">The full range</p>
+        <h3>Whole spices &amp; mouth fresheners, 50 g to 30 kg.</h3>
+      </div>
+      <span class="btn btn--light">View all products <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a>
+  </div>
+</section>
+
+<!-- Process -->
+<section class="section process" id="process">
+  <div class="process__inner">
+    <div class="process__copy reveal">
+      <p class="kicker kicker--light">Precisely processed with German technology</p>
+      <h2>Only the cleanest seed makes it into the pouch.</h2>
+      <p class="lead">Every batch runs through India's largest Bühler Sortex clean plant. Optical sorters scan seed by seed and reject stones, dust and discoloured grains — so what reaches you is bold, uniform and pure.</p>
+      <ul class="steps">
+        <li><span>01</span><div><h4>Farm-fresh sourcing</h4><p>Hand-picked lots from Saurashtra, Gujarat — one of the world's richest oilseed and spice belts.</p></div></li>
+        <li><span>02</span><div><h4>Sortex cleaning</h4><p>Bühler optical sorting removes every speck of impurity. No polishing, no artificial shine.</p></div></li>
+        <li><span>03</span><div><h4>Lab-tested batches</h4><p>An in-house QA team checks every lot for consistent flavour, aroma and safety.</p></div></li>
+        <li><span>04</span><div><h4>Food-grade packing</h4><p>Sealed in food-grade pouches to lock in freshness, all year round.</p></div></li>
+      </ul>
+    </div>
+    <div class="sorter reveal" aria-label="Animation of seeds being optically sorted">
+      <canvas id="sorter"></canvas>
+      <div class="sorter__hud">
+        <div><small>Seeds scanned</small><b id="scanCount">0</b></div>
+        <div><small>Impurities removed</small><b id="rejectCount">0</b></div>
+        <div><small>Purity</small><b>99.9%</b></div>
+      </div>
+      <span class="sorter__label">How Sortex cleaning works</span>
+    </div>
+  </div>
+</section>
+
+<!-- Story / Heritage -->
+<section class="section story" id="story">
+  <div class="story__grid">
+    <div class="story__year reveal">
+      <span class="since">Since</span>
+      <span class="year" data-count="1981">1981</span>
+    </div>
+    <div class="story__copy reveal">
+      <p class="kicker">Our story</p>
+      <h2>Four decades of export quality, now in Indian kitchens.</h2>
+      <p class="lead">ANNAM Organics is part of Dhaval Agri Exports, which has processed and exported oilseeds and spices since 1981. We launched ANNAM to bring that same export-grade quality home — with the promise of consistent flavour, every season.</p>
+      <div class="stats">
+        <div><b><span data-count="40">40</span>+</b><small>years of spice heritage</small></div>
+        <div><b><span data-count="100">100</span>%</b><small>natural — no colours or preservatives</small></div>
+        <div><b>50g–30kg</b><small>pack sizes for home &amp; business</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Range banner -->
+<section class="section bulk" id="bulk">
+  <div class="bulk__card reveal">
+    <div class="bulk__img"><img src="assets/range-banner.webp" alt="The ANNAM range of whole spices and mouth fresheners" loading="lazy"/></div>
+    <div class="bulk__copy">
+      <p class="kicker kicker--gold">For homes, caterers &amp; restaurants</p>
+      <h2>Stock up and save on value packs.</h2>
+      <p>Economy 900 g pouches give the best price per gram. Need more? Bulk packs up to 30 kg ship straight from our Rajkot facility.</p>
+      <div class="sizes">
+        <span>50 g</span><span>100 g</span><span>250 g</span><span>500 g</span><span class="on">900 g</span><span>1 kg</span><span>30 kg</span>
+      </div>
+      <a href="#shop" class="btn btn--primary">Shop value packs <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- Cook with love -->
+<section class="section love">
+  <div class="section__head reveal">
+    <p class="kicker kicker--red">Cook with love</p>
+    <h2>Little seeds, big traditions.</h2>
+  </div>
+  <div class="love-grid">
+    <div class="love-card reveal">
+      <div class="love-card__icon" style="--c:#8fa05a">
+        <svg viewBox="0 0 48 48"><ellipse cx="24" cy="24" rx="7" ry="18" transform="rotate(30 24 24)"/><path d="M18 14l12 20M15 20l13 4M20 30l13-4" /></svg>
+      </div>
+      <h3>After-meal mukhwas</h3>
+      <p>A spoon of roasted fennel and til after dinner — the oldest digestive in the Indian home.</p>
+    </div>
+    <div class="love-card reveal">
+      <div class="love-card__icon" style="--c:#2a2a2a">
+        <svg viewBox="0 0 48 48"><circle cx="24" cy="26" r="14"/><path d="M14 22c4-3 16-3 20 0"/><circle cx="20" cy="28" r="1.6"/><circle cx="27" cy="31" r="1.6"/><circle cx="26" cy="24" r="1.6"/></svg>
+      </div>
+      <h3>Til laddoos &amp; chikki</h3>
+      <p>Black sesame roasted with jaggery for winter sweets packed with calcium and iron.</p>
+    </div>
+    <div class="love-card reveal">
+      <div class="love-card__icon" style="--c:#a07a4a">
+        <svg viewBox="0 0 48 48"><path d="M8 26h32a16 14 0 0 1-32 0z"/><path d="M18 18c0-4 4-4 4-8M26 18c0-4 4-4 4-8"/></svg>
+      </div>
+      <h3>Tadka &amp; everyday cooking</h3>
+      <p>Dill and carom in the tempering bring warmth and aroma to dals, parathas and pickles.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Trust -->
+<section class="trust">
+  <div class="trust__item"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="m9 12 2 2 4-4"/></svg><span>No artificial colours</span></div>
+  <div class="trust__item"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/></svg><span>Lab-tested batches</span></div>
+  <div class="trust__item"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><circle cx="12" cy="12" r="4"/></svg><span>100% vegetarian</span></div>
+  <div class="trust__item"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span>Free delivery over ₹499</span></div>
+</section>
+
+<!-- Newsletter -->
+<section class="section newsletter">
+  <div class="newsletter__card reveal">
+    <div>
+      <h2>Get 10% off your first order.</h2>
+      <p>Seasonal recipes, new blends and members-only offers. No spam, ever.</p>
+    </div>
+    <form class="newsletter__form" onsubmit="event.preventDefault(); this.classList.add('done');">
+      <input type="email" placeholder="Your email address" aria-label="Email address" required />
+      <button class="btn btn--primary" type="submit">Subscribe</button>
+      <span class="newsletter__ok">Thank you! Check your inbox.</span>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="footer__top">
+    <div class="footer__brand">
+      <a href="#" class="brand brand--light" aria-label="Annam home">
+        <svg class="brand__mark" viewBox="0 0 100 92" aria-hidden="true">
+          <path d="M50 2 L98 88 H2 Z M50 27 L80 77 H57 L50 85 L43 77 H20 Z" fill="#b9b45a" fill-rule="evenodd"/>
+          <circle cx="50" cy="61" r="11" fill="none" stroke="var(--gold)" stroke-width="6"/>
+        </svg>
+        <span class="brand__word">ANNAM</span>
+      </a>
+      <p>Eat Natural. Live Natural.<br/>Export-quality whole spices, seeds &amp; mukhwas from Gujarat.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Shop</h4>
+      <a href="#shop">Whole spices</a><a href="#shop">Seeds</a><a href="#shop">Mukhwas</a><a href="#bulk">Bulk packs</a>
+    </div>
+    <div class="footer__col">
+      <h4>Company</h4>
+      <a href="#story">Our story</a><a href="#process">Our process</a><a href="#">Export enquiries</a><a href="#">Contact</a>
+    </div>
+    <div class="footer__col">
+      <h4>Visit</h4>
+      <p>Annam Organics Pvt. Ltd.<br/>GA-22, New Market Yard,<br/>Morbi Highway Road, Rajkot – 360003, Gujarat</p>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© 2026 Annam Organics Pvt. Ltd.</span>
+    <span>Concept home page — sample for review</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+<script type="module" src="scene.js"></script>
+<script src="main.js" defer></script>
+</body>
+</html>
